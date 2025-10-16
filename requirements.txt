@@ -1,0 +1,17 @@
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+numpy
+opencv-python
+matplotlib
+tqdm
+scikit-learn
+Pillow
+albumentations==1.4.0
+
+
+
+
+
+
+

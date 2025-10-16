@@ -1,0 +1,2 @@
+Test Dice: 0.9781
+Test IoU: 0.9580
